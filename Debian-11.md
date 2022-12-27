@@ -37,8 +37,10 @@ Netzwerk-Software installieren
 # apt-get install net-tools iptables openssh-server vim
 ```
 
-## Konfigurationsdateien
+## Konfigurationsdateien 
 > Zeilennummern können abweichen!
+
+### Gateway IP für internes Netz
 
 in **/etc/network/interfaces** mit nano oder vim 
 ```
@@ -55,6 +57,16 @@ in **/etc/network/interfaces** mit nano oder vim
 ```
 speichern (nano: ctl o - enter - ctl x - enter)
 
+### Enable forwarding
+ 
+in **/etc/sysctl.conf**
+```
+28 #net.ipv4.ip_forward=1           <--- '#' wegmachen und speichern, dann:
+
+# init 6 (oder reboot)
+```
+### Root-Login per SSH erlauben
+
 in **/etc/ssh/sshd_config**
 
 ```
@@ -64,12 +76,6 @@ unter der Zeile
 35 PermitRootLogin yes              <--- einfügen und speichern, dann:
 
 # systemctl restart sshd
-```
-in **/etc/sysctl.conf**
-```
-28 #net.ipv4.ip_forward=1           <--- '#' wegmachen und speichern, dann:
-
-# init 6 (oder reboot)
 ```
 
 ## Problembehandlung
