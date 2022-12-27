@@ -63,6 +63,8 @@ Integrationsdienste -> Gastdienste: ja
   - !! nicht 'enter' drücken, nur Pfeil, Tab und Leertasten verwenden !!
   - Sternchen bei 'SSH server' setzen
   - Sternchen bei 'Standard-Systemwerkzeuge' drinlassen
-  - jetz 'enter'
+  - jetzt 'enter'
+
+# rockylinux Installation
 
 
