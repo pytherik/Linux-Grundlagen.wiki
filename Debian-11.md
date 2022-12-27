@@ -50,8 +50,8 @@ in **/etc/network/interfaces** mit nano oder vim
 -> am Ende folgende Zeilen einfügen:
 16 auto eth1
 17 iface eth1 inet static
-18  address 10.210.210.254
-19  netmask 255.255.255.0
+18     address 10.210.210.254
+19     netmask 255.255.255.0
 ```
 speichern (nano: ctl o - enter - ctl x - enter)
 
