@@ -26,6 +26,52 @@
   - Sternchen bei 'Standard-Systemwerkzeuge' drinlassen
   - jetzt 'enter'
 
-## Konfiguration
+## Installation von der Kommandozeile
 
-i
+System updaten
+```
+# apt-get update && apt-get upgrade
+```
+Netzwerk-Software installieren
+```
+# apt-get install net-tools iptables openssh-server vim
+```
+
+## Konfigurationsdateien
+
+in **/etc/network/interfaces** mit nano oder vim 
+```
+# This file describes the network interfaces available on your system
+.
+.
+.
+-> am Ende folgende Zeilen einfügen:
+auto eth1
+iface eth1 inet static
+  address 10.210.210.254
+  netmask 255.255.255.0
+```
+speichern (nano: ctl o - enter - ctl x - enter)
+
+in **/etc/ssh/sshd_config**
+
+```
+unter der Zeile
+#PermitRootLogin prohibit-password
+PermitRootLogin yes                 <--- einfügen und speichern, dann:
+
+# systemctl restart sshd
+```
+in **/etc/sysctl.conf**
+```
+#net.ipv4.ip_forward=1  <--- '#' wegmachen und speichern, dann:
+
+# init 6 (oder reboot)
+```
+
+## Problembehandlung
+
+- es wird versucht, von CD-Rom zu installieren:
+  - in `/etc/apt/sources.list` die Zeile 
+  - `deb cdrom: [Debian GNU/Linux ....` mit # auskommentieren
+  
