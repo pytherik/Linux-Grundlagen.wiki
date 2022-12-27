@@ -25,3 +25,7 @@
   - Sternchen bei 'SSH server' setzen
   - Sternchen bei 'Standard-Systemwerkzeuge' drinlassen
   - jetzt 'enter'
+
+## Konfiguration
+
+i
