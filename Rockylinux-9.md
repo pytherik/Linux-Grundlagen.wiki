@@ -18,3 +18,16 @@
   - Fertig (bei zu kurzem Passwort zweimal klicken!)
 - Installation starten
 
+## Installation von der Kommandozeile
+
+System aktualisieren:
+```
+# dnf update
+```
+Netzwerk-Software installieren:
+```
+# dnf install net-tools openssh-server vim
+```
+
+## Konfiguration
+
