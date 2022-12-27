@@ -29,5 +29,17 @@ Netzwerk-Software installieren:
 # dnf install net-tools openssh-server vim
 ```
 
-## Konfiguration
+## Konfigurationsdateien
+
+in **/etc/ssh/sshd_config**
+
+```
+unter der Zeile
+
+34 #PermitRootLogin prohibit-password
+35 PermitRootLogin yes              <--- einfügen und speichern, dann:
+
+# systemctl restart sshd
+```
+
 
