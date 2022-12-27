@@ -20,11 +20,11 @@
 
 ## Installation von der Kommandozeile
 
-System aktualisieren:
+#### System aktualisieren:
 ```
 # dnf update
 ```
-Netzwerk-Software installieren:
+#### Netzwerk-Software installieren:
 ```
 # dnf install net-tools openssh-server vim
 ```
