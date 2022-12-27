@@ -33,7 +33,7 @@ The key's randomart image is:
 # ssh-copy-id root@10.210.210.1       <--- an rocky
 ```
 **SSH Aliase erstellen**
-``` bash
+```
 # vim /home/erik/.ssh/config
 
 1 Host deb
