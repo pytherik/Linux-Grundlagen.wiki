@@ -28,11 +28,11 @@
 
 ## Installation von der Kommandozeile
 
-System updaten
+#### System aktualisieren
 ```
 # apt-get update && apt-get upgrade
 ```
-Netzwerk-Software installieren
+#### Netzwerk-Software installieren
 ```
 # apt-get install net-tools iptables openssh-server vim
 ```
