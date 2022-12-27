@@ -9,11 +9,12 @@ Aktionen:
 Neu -> Virtueller Computer...
 
 ```
-Name        ebdeb, ebroc         Cinnamon
-Generation  2                    2
-RAM         2048MB               4096MB
-Verbindung  V-Switch-External    V-Switch-External
-Festplatte  8GB                  50GB
+Name OS     ebdeb               ebroc               Cinnamon
+Generation  2                   2                   2
+RAM         2048MB              2048MB              4096MB
+Verbindung  V-Switch-External   V-Switch-External   V-Switch-External
+            LinuxNetwork(s.u.)
+Festplatte  8GB                 8GB                 50GB
 ```
 
 In 'Manager für virtuelle Switches' 
@@ -36,8 +37,10 @@ Prüfpunkte -> Prüfpunkete aktivieren: nein
 nur Cinnamon
 Integrationsdienste -> Gastdienste: ja
 ```
+### Nach der Installation
 
+- LinuxMint und rockylinux 
+  - in Einstellungen 'Netzwerkkarte' auf 'LinuxNetwork' ändern
 
-# rockylinux Installation
 
 
