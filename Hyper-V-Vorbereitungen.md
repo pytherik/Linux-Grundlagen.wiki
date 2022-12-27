@@ -24,7 +24,7 @@ In 'Manager für virtuelle Switches'
 In Einstellungen (rechte Maustaste auf Virtuellen Computer)
 ```
 Nur debian:
-Hardware hinzufügen -> Netzwerkkarte -> Virtueller Switch: LunxNetwork
+Hardware hinzufügen -> Netzwerkkarte -> Virtueller Switch: LinuxNetwork
 ```
 ```
 alle:
