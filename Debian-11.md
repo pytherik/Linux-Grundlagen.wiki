@@ -42,15 +42,16 @@ Netzwerk-Software installieren
 
 in **/etc/network/interfaces** mit nano oder vim 
 ```
-# This file describes the network interfaces available on your system
+1# This file describes the network interfaces available on your system
 .
 .
 .
+15
 -> am Ende folgende Zeilen einfügen:
 16 auto eth1
 17 iface eth1 inet static
 18  address 10.210.210.254
-19 netmask 255.255.255.0
+19  netmask 255.255.255.0
 ```
 speichern (nano: ctl o - enter - ctl x - enter)
 
