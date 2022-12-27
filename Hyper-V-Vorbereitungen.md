@@ -9,12 +9,12 @@ Aktionen:
 Neu -> Virtueller Computer...
 
 ```
-Name OS     ebdeb                   ebroc                   Cinnamon
-Generation  2                       2                       2
-RAM         2048MB                  2048MB                  4096MB
-Verbindung  V-Switch-External       V-Switch-External       V-Switch-External
-            LinuxNetwork(s.u.)
-Festplatte  8GB                     8GB                     50GB
+Name OS         ebdeb                   ebroc                   Cinnamon
+Generation      2                       2                       2
+RAM             2048MB                  2048MB                  4096MB
+Verbindung 1    V-Switch-External       V-Switch-External       V-Switch-External
+           2    LinuxNetwork(s.u.)      -                       -
+Festplatte      8GB                     8GB                     50GB
 ```
 
 In 'Manager für virtuelle Switches' 
