@@ -31,6 +31,8 @@ Netzwerk-Software installieren:
 
 ## Konfigurationsdateien
 
+### Root-Login per SSH erlauben
+
 in **/etc/ssh/sshd_config**
 
 ```
