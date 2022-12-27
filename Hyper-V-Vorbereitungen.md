@@ -30,7 +30,7 @@ Hardware hinzufügen -> Netzwerkkarte -> Virtueller Switch: LinuxNetwork
 alle:
 Firmware -> Festplatte eins nach oben
 Sicherheit -> Sicheren Start aktivieren: nein (Häkchen raus)
-Prozessor -> Anzahl virt. Prozessoren: 2
+Prozessor -> Anzahl virt. Prozessoren: 2 (Cinnamon: 4)
 Prüfpunkte -> Prüfpunkete aktivieren: nein
 ```
 ```
