@@ -61,13 +61,13 @@ in **/etc/ssh/sshd_config**
 unter der Zeile
 
 34 #PermitRootLogin prohibit-password
-35 PermitRootLogin yes9                 <--- einfügen und speichern, dann:
+35 PermitRootLogin yes              <--- einfügen und speichern, dann:
 
 # systemctl restart sshd
 ```
 in **/etc/sysctl.conf**
 ```
-28 #net.ipv4.ip_forward=1  <--- '#' wegmachen und speichern, dann:
+28 #net.ipv4.ip_forward=1           <--- '#' wegmachen und speichern, dann:
 
 # init 6 (oder reboot)
 ```
