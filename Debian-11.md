@@ -67,11 +67,10 @@ in **/etc/sysctl.conf**
 ### IP Adressen Maskieren
 **Datei /etc/rc.local erstellen**
 ```
-# vim /etc/rc.local
-
 1 #! /bin/bash
 2 iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
-:wq
+```
+```
 # iptables -t nat -L -v         <--- zum Anzeigen
 ```
 ### Root-Login per SSH erlauben
