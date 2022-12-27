@@ -43,5 +43,23 @@ unter der Zeile
 
 # systemctl restart sshd
 ```
+## Netzwerkeinstellungen
 
+Networkmanager Terminal User Interface starten
+```
+# nmtui
 
+Eine Verbindung bearbeiten
+eth0 <Bearbeiten>
+     <Manuell>
+Adressen 10.210.210.1/24
+Gateway 10.210.210.254
+DNS-Server 8.8.8.8
+<OK>
+<Zurück>
+Eine Verbindung aktivieren
+<Deaktivieren>
+<Aktivieren>
+<Zurück>
+Beenden 
+```
