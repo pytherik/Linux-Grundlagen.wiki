@@ -71,7 +71,9 @@ in **/etc/sysctl.conf**
 2 iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
 ```
 ```
-# iptables -t nat -L -v         <--- zum Anzeigen
+# chmod +x /etc/rc.local       <--- Datei ausführbar machen
+# init 6                       <--- Neustart
+# iptables -t nat -L -v        <--- zum Anzeigen
 ```
 ### Root-Login per SSH erlauben
 
