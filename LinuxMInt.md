@@ -44,7 +44,7 @@ The key's randomart image is:
 6     HostName 10.210.210.1
 7     User root
 8     IdentityFile /home/erik/.ssh/id_rsa
-:wq
+
 
 # ssh root@deb
 
