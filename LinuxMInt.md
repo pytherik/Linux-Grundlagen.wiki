@@ -29,17 +29,17 @@ The key's randomart image is:
 ```
 **Public key an Remote Hosts verteilen**
 ```
-# ssh-copy-id root@10.210.210.254     <--- an debian 
-# ssh-copy-id root@10.210.210.1       <--- an rocky
+# ssh-copy-id root@10.210.210.254     <--- public-key senden: an debian 
+# ssh-copy-id root@10.210.210.1       <---                    an rocky
 ```
 **SSH Aliase erstellen**
 ```
 # vim /home/erik/.ssh/config
 
 1 Host deb
-2     HostName 10.210.210.254
-3     User root
-4     IdentityFile /home/erik/.ssh/id_rsa
+2     HostName 10.210.210.254                <--- IP Adresse des remote-hosts
+3     User root                              <--- als root anmelden
+4     IdentityFile /home/erik/.ssh/id_rsa    <--- Speicherort für private-key auf local-host
 5 Host roc
 6     HostName 10.210.210.1
 7     User root
