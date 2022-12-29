@@ -36,7 +36,7 @@ The key's randomart image is:
 ```
 # vim /home/erik/.ssh/config
 
-1 Host deb
+1 Host deb                                   <--- Alias des remote-hosts (frei wählbar)
 2     HostName 10.210.210.254                <--- IP Adresse des remote-hosts
 3     User root                              <--- als root anmelden
 4     IdentityFile /home/erik/.ssh/id_rsa    <--- Speicherort für private-key auf local-host
