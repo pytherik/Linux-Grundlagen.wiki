@@ -29,8 +29,8 @@ The key's randomart image is:
 ```
 **Public key an Remote Hosts verteilen**
 ```
-# ssh-copy-id root@10.210.210.254     <--- public-key senden: an debian 
-# ssh-copy-id root@10.210.210.1       <---                    an rocky
+# ssh-copy-id root@10.210.210.254           <--- public-key senden: an debian 
+# ssh-copy-id root@10.210.210.1             <---                    an rocky
 ```
 **SSH Aliase erstellen**
 ```
