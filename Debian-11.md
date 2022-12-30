@@ -65,7 +65,8 @@ in **/etc/sysctl.conf**
 ```
 28 #net.ipv4.ip_forward=1      <--- '#' wegmachen und speichern, dann:
 
-# init 6 (oder reboot)
+# sysctl net.ipv4.ip_forward=1 <--- aktiviert forwarding
+# init 6 (oder reboot)         <--- oder 
 ```
 ### IP Adressen Maskieren
 **Datei /etc/rc.local erstellen**
